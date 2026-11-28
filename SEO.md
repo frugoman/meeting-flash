@@ -14,7 +14,7 @@ Demand is real but crowded: In Your Face, Chime, Calerto, Here Goes, Slapss, Lou
 
 Candidate guides, ranked:
 1. Full-screen meeting alert on Mac (WRITTEN: /guides/full-screen-meeting-alert-mac/)
-2. Mac Calendar notifications not showing / missed (troubleshooting: Focus, Alerts style, Exchange sync)
+2. Mac Calendar notifications not showing / missed (WRITTEN 2026-11-28: /guides/mac-calendar-alerts-not-working/, target "mac calendar alerts not working", from keyword-ideas autocomplete, no GSC data yet)
 3. Meeting reminders for ADHD / hyperfocus on Mac
 4. Best Mac meeting reminder apps compared (honest comparison; highest intent, needs care)
 5. Outlook/Exchange meetings not alerting on Mac (add account to Internet Accounts)

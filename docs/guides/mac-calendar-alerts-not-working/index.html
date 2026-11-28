@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mac Calendar alerts not working? How to fix them | MeetingFlash</title>
+<meta name="description" content="Mac Calendar alerts not showing up or not making a sound? Check these settings in order: notifications, Focus, screen sharing, default alerts and account sync.">
+<link rel="canonical" href="https://meetingflash.frusoft.dev/guides/mac-calendar-alerts-not-working/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Mac Calendar alerts not working? How to fix them">
+<meta property="og:description" content="A checklist for Calendar alerts that never appear on your Mac: notification settings, Focus, screen sharing, default alerts and account sync.">
+<meta property="og:image" content="https://meetingflash.frusoft.dev/assets/poster.jpg">
+<meta property="og:url" content="https://meetingflash.frusoft.dev/guides/mac-calendar-alerts-not-working/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mac Calendar alerts not working? How to fix them">
+<meta name="twitter:description" content="A checklist for Calendar alerts that never appear on your Mac: notification settings, Focus, screen sharing, default alerts and account sync.">
+<meta name="twitter:image" content="https://meetingflash.frusoft.dev/assets/poster.jpg">
+<link rel="icon" href="/assets/favicon.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Mac Calendar alerts not working? How to fix them","author":{"@type":"Person","name":"Nicolas Frugoni","url":"https://github.com/frugoman"},"datePublished":"2026-11-28","mainEntityOfPage":"https://meetingflash.frusoft.dev/guides/mac-calendar-alerts-not-working/","image":"https://meetingflash.frusoft.dev/assets/poster.jpg"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why do I get Calendar alerts on my iPhone but not on my Mac?","acceptedAnswer":{"@type":"Answer","text":"Notification settings and Focus are set per device. Check System Settings, Notifications, Calendar on the Mac, and whether a Focus is on there. If the event has no alert when you open it on the Mac, the alert was not synced or set for that account."}},{"@type":"Question","name":"Why don't Calendar alerts show while I share my screen?","acceptedAnswer":{"@type":"Answer","text":"macOS can hold notifications back while the display is mirrored or shared. The setting is in System Settings, Notifications: Allow notifications when mirroring or sharing the display."}},{"@type":"Question","name":"Do Outlook meetings alert in the Mac Calendar app?","acceptedAnswer":{"@type":"Answer","text":"Only if the work account is added under System Settings, Internet Accounts with Calendars turned on. Events that live only in the Outlook app are not in macOS Calendar."}}]}]}</script>
+<style>
+:root{--bg:#fff;--fg:#1C1E22;--dim:#5A5F68;--sig:#E02D22;--rule:#D5D8DE;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#141619;--fg:#F0F1F3;--dim:#9AA0AA;--sig:#FF5A50;--rule:#2C3037}}
+body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.65 -apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif}
+main{max-width:680px;margin:0 auto;padding:32px 20px 64px}
+a{color:var(--sig)}h1{font-size:2rem;line-height:1.2}h2{margin-top:2em}
+.dim{color:var(--dim)}code{background:rgba(127,127,127,.15);padding:2px 6px;border-radius:5px;font-size:.9em}
+.cta{border:1px solid var(--rule);border-radius:12px;padding:16px 20px;margin:28px 0}
+img{max-width:100%;height:auto;border-radius:10px}
+</style>
+<script defer src="/analytics.js" data-mid="G-4VP0CDEM0D"></script>
+</head>
+<body>
+<main>
+<p><a href="/">← MeetingFlash</a></p>
+<h1>Mac Calendar alerts not working? How to fix them</h1>
+<p class="dim">By Nicolas Frugoni, who builds MeetingFlash.</p>
+
+<p>A meeting starts, and your Mac stayed silent. Calendar alerts on macOS pass through several layers: the event needs an alert, the account has to sync it, Calendar must be allowed to notify you, and nothing (a Focus, a shared screen) may hold the notification back. When an alert never shows up, one of those layers is off. Work through them in this order; the first ones fix most cases. Menu names below are from macOS Sonoma and Sequoia and may differ slightly on other versions.</p>
+
+<h2>1. Check that the event has an alert at all</h2>
+<p>Open the meeting in the Calendar app and look at the <strong>alert</strong> field. If it says <em>None</em>, there is nothing to fire, and no notification setting will change that.</p>
+<ul>
+<li>Invitations and events synced from work accounts don't always carry a reminder. Add one to the event to test.</li>
+<li>To get alerts on new events by default, open <strong>Calendar, Settings, Alerts</strong>, pick the account at the top, and set <strong>Events</strong> to a time such as 5 or 10 minutes before. Defaults are per account, so repeat it for each one (iCloud, Google, Exchange).</li>
+</ul>
+
+<h2>2. Allow Calendar notifications</h2>
+<ol>
+<li>Open <strong>System Settings, Notifications</strong> and choose <strong>Calendar</strong> in the list of apps.</li>
+<li>Make sure <strong>Allow notifications</strong> is on.</li>
+<li>Set the style to <strong>Alerts</strong> if you want the notification to stay on screen until you dismiss it. <strong>Banners</strong> leave by themselves after a few seconds, which is why they're easy to miss.</li>
+<li>Turn on <strong>Play sound for notification</strong> if you rely on hearing it.</li>
+</ol>
+
+<h2>3. Look for a Focus or Do Not Disturb</h2>
+<p>A Focus silences notifications from apps it doesn't allow, and it can turn on without you noticing:</p>
+<ul>
+<li><strong>Schedules.</strong> In <strong>System Settings, Focus</strong>, open each Focus and check its schedules, for example a work Focus that starts every morning.</li>
+<li><strong>Shared from your iPhone.</strong> With <strong>Share across devices</strong> on, a Focus you turn on on your iPhone also turns on on your Mac.</li>
+<li><strong>Allowed apps.</strong> If you want meeting alerts during a Focus, open that Focus, go to its allowed notifications and add <strong>Calendar</strong>.</li>
+</ul>
+<p>The Focus icon in the menu bar or Control Center shows whether one is on right now.</p>
+
+<h2>4. Screen sharing, a locked screen or a sleeping display</h2>
+<p>At the top of <strong>System Settings, Notifications</strong> there are switches for allowing notifications <strong>when the display is sleeping</strong>, <strong>when the screen is locked</strong> and <strong>when mirroring or sharing the display</strong>. If alerts go missing exactly when you present or share your screen in a call, the last switch is the likely cause. Leaving it off keeps notifications out of a screen share, so decide which you prefer.</p>
+
+<h2>5. Make sure the account is syncing</h2>
+<p>An alert can only fire for an event your Mac knows about. If a meeting is on your phone or in the web calendar but missing on the Mac, it's a sync problem, not a notification problem.</p>
+<ul>
+<li>Open <strong>System Settings, Internet Accounts</strong>, select the account and check that <strong>Calendars</strong> is turned on.</li>
+<li>In <strong>Calendar, Settings, Accounts</strong>, check the account is enabled and look at <strong>Refresh calendars</strong>. A long interval means changes arrive late; <em>Push</em> or every few minutes keeps it current where the account supports it.</li>
+<li>Choose <strong>View, Refresh Calendars</strong> to force a sync and see whether the event appears.</li>
+<li><strong>Outlook users:</strong> the Mac Calendar app can't see events that live only inside the Outlook app. Add your Exchange or Microsoft 365 account under <strong>Internet Accounts</strong> with Calendars on, and its meetings show up in Calendar.</li>
+</ul>
+
+<h2>6. Alerts arrive at the wrong time</h2>
+<p>If alerts fire an hour early or late, check the time zone. Make sure the Mac's date and time are set automatically in <strong>System Settings, General, Date &amp; Time</strong>. If you travel or work across time zones, <strong>Calendar, Settings, Advanced, Turn on time zone support</strong> lets you see and set the time zone per event.</p>
+
+<h2>7. Restart the parts that deliver alerts</h2>
+<p>If every setting looks right and alerts still don't appear, restart your Mac. That is the simplest way to reset Calendar's background process and Notification Center. If you're comfortable with Terminal, you can restart only those two; macOS relaunches both by itself:</p>
+<p><code>killall CalendarAgent</code><br><code>killall NotificationCenter</code></p>
+<p>Then create a test event two minutes from now with an alert <em>at time of event</em> and wait for it.</p>
+
+<h2>When the settings are right but you still miss meetings</h2>
+<p>Sometimes the notification does arrive and you just don't see it: a banner in the corner of one display, while you're deep in an editor with headphones on. If that sounds familiar, our other guide covers <a href="/guides/full-screen-meeting-alert-mac/">how to get a full-screen meeting alert on Mac</a>.</p>
+<p><a href="/">MeetingFlash</a> is the free, open-source menu bar app I built for this. It reads the same calendars as the macOS Calendar app, so step 5 still applies. But it doesn't send a notification: it covers every display with a flash showing the meeting title, until you click or press a key, at times you choose in its own settings (at start, or 1 to 30 minutes before). Notification styles and Calendar's default alerts don't affect it, and an event doesn't need an alert of its own to trigger it.</p>
+<img src="/assets/poster.jpg" alt="MeetingFlash flashing a Mac screen red with the meeting title" width="1920" height="1200" loading="lazy">
+
+<div class="cta">
+<strong>Install</strong><br>
+<code>brew install --cask frugoman/tap/meeting-flash</code><br>
+<span class="dim">Requires macOS 14 or later. Or <a data-cta="download" href="https://github.com/frugoman/homebrew-tap/releases?q=meeting-flash">download the zip</a>.</span>
+</div>
+
+<h2>FAQ</h2>
+<h3>Why do I get Calendar alerts on my iPhone but not on my Mac?</h3>
+<p>Notification settings and Focus are set per device. Check step 2 and step 3 on the Mac. If the event shows no alert when you open it on the Mac, the alert wasn't synced or set for that account (step 1).</p>
+<h3>Why don't Calendar alerts show while I share my screen?</h3>
+<p>macOS can hold notifications back while the display is mirrored or shared. See step 4.</p>
+<h3>Do Outlook meetings alert in the Mac Calendar app?</h3>
+<p>Only if the work account is added under <strong>System Settings, Internet Accounts</strong> with Calendars on. Events that live only in the Outlook app aren't in macOS Calendar.</p>
+<p class="dim"><a href="/">MeetingFlash home</a> · <a href="/guides/full-screen-meeting-alert-mac/">Guide: full-screen meeting alerts on Mac</a></p>
+</main>
+</body>
+</html>
