@@ -27,3 +27,6 @@ Pushed to main as cbe306d; live audit of https://meetingflash.frusoft.dev: 18/21
 
 ## Analytics
 GA4 `G-4VP0CDEM0D` via `docs/analytics.js` (copy of the playbook's site-analytics.js, unchanged), on the home page and the guide. Consent default denied; events: `page_view`, `cta_click` (download links tagged `data-cta="download"`), `guide_read`. No App Store link (Mac app), so no campaign tokens; JSON-LD downloadUrl left untagged. Privacy paragraph added to the home page. No CSP on this site.
+
+## llms.txt
+`docs/llms.txt` is generated from sitemap.xml (served at /llms.txt). Regenerate after each new guide: `node ~/.claude/skills/frusoft-playbook/scripts/llms-txt.mjs --dir docs --host meetingflash.frusoft.dev --name "MeetingFlash" --summary "<1-2 sentences>" [--about "<paragraph>"]`, then commit it.

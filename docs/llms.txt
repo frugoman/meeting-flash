@@ -1,0 +1,12 @@
+# MeetingFlash
+
+> MeetingFlash is a free, open-source macOS app that fills every display with a full-screen flash right before a meeting starts and keeps it there until you click or press a key. Made by Frusoft.
+
+It reads meetings from the macOS Calendar and supports several alerts per meeting, each with its own flash and sound. You can choose which audio outputs may play alerts and set Wi-Fi rules for sound. Flash colour, opacity or a custom photo are configurable. The menu bar counts down to the next meeting and the upcoming list joins Teams, Zoom, Meet and Webex calls. Requires macOS 14 or later.
+
+## Main pages
+- [MeetingFlash: full-screen meeting alert for Mac](https://meetingflash.frusoft.dev/): A tiny macOS menu bar app that turns your whole screen red right before a meeting starts, and keeps it there until you notice.
+
+## Guides
+- [How to get a full-screen meeting alert on Mac](https://meetingflash.frusoft.dev/guides/full-screen-meeting-alert-mac/): Mac Calendar notifications are easy to miss when you're focused. Why that happens, what to change in macOS, and how a full-screen alert fixes it.
+- [Mac Calendar alerts not working? How to fix them](https://meetingflash.frusoft.dev/guides/mac-calendar-alerts-not-working/): Mac Calendar alerts not showing up or not making a sound? Check these settings in order: notifications, Focus, screen sharing, default alerts and account sync.
